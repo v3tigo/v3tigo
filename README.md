@@ -1,32 +1,45 @@
-# Hi, I'm Daniel 👋
+# 👋 Intro
 
-### 🩺 Final-year medical student · ⚙️ AI Automation & GitHub Actions Engineer
+Hello, I'm Daniel. I'm a final-year medical student and AI automation engineer. I build smart systems, automate repetitive business and clinical workflows with GitHub Actions and Python, and turn messy operational bottlenecks into tested, audit-ready pipelines.
 
-I build automated systems that eliminate repetitive operational bottlenecks across **business workflows** and **healthcare operations**—with built-in guardrails, PHI redaction, test suites, and documented limitations.
+---
 
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![Python](https://img.shields.io/badge/Python%203.12-3776AB?logo=python&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?logo=make&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white)
+## ✨ About me
 
-## 🚀 Featured Repositories
+- ✨ Creating automation solutions (and catching edge-case bugs with `pytest` & CI) along the way
+- 🩺 Final-year medical student building decision-support & healthcare ops prototypes (with PHI redaction and clinician sign-off)
+- 🧠 Experienced in GitHub Actions workflows, structured LLM pipelines, RAG evaluation gates, and human-in-the-loop (HITL) routing
+- 📚 Currently exploring Continuous AI in GitHub Actions, n8n/Make/Zapier integrations, and clinical workflow automation
+- 🎯 Goals: Build scalable backend automations and intelligent, reliable systems for companies and clinics
+- 🎲 Fun fact: I enjoy combining engineering logic with no-code/low-code automation
 
-### 🤖 [AI Automation Portfolio & GitHub Actions Suite](https://github.com/v3tigo/ai-automation-portfolio)
-- **5 GitHub Actions AI Workflows** (Healthcare Discharge & Referral Gate, Issue/SLA Triage, PR Security Review, Daily Opportunity Digest, Automated Release Notes) + CI test suite.
-- Includes [captured demos](https://github.com/v3tigo/ai-automation-portfolio/blob/main/github-actions-automations/DEMOS.md), [limitations](https://github.com/v3tigo/ai-automation-portfolio/blob/main/github-actions-automations/LIMITATIONS.md), and [test results](https://github.com/v3tigo/ai-automation-portfolio/blob/main/github-actions-automations/TEST_RESULTS.md).
+---
 
-### 🏥 Healthcare Ops & Clinical Support Prototypes
-- **[Clinic Patient Intake AI](https://github.com/v3tigo/clinic-patient-intake-ai)** — PHI masking + red-flag emergency escalation
-- **[Clinical SOAP Notes AI](https://github.com/v3tigo/clinical-soap-notes-ai)** — Consultation transcript → SOAP note + after-visit summary (clinician sign-off required)
-- **[Prior-Auth Appeal AI](https://github.com/v3tigo/prior-auth-appeal-ai)** — Prior-authorization packet builder & denial appeal generator
+## 💻 I code with
 
-### ⚙️ Business & Engineering Automations
-- **[AI Automation Starter](https://github.com/v3tigo/ai-automation-starter)** — Production engine for GitHub Actions + n8n/Make/Zapier
-- **[RAG Eval Pipeline](https://github.com/v3tigo/rag-eval-pipeline)** — Grounded BM25 RAG + golden-dataset CI quality gates
-- **[PDF Invoice Processor](https://github.com/v3tigo/pdf-invoice-processor)** — Line-item extraction, math reconciliation & anomaly flags
-- **[Lead Enrichment Pipeline](https://github.com/v3tigo/lead-enrichment-pipeline)** — Website scrape, ICP scoring & outreach drafts
-- **[Data Cleaning ETL AI](https://github.com/v3tigo/data-cleaning-etl-ai)** — CSV/CRM normalization, deduplication & audit quarantine
-- **[Inbox Triage Agent](https://github.com/v3tigo/inbox-triage-agent)** — Support/sales/billing triage, SLA breach detection & HITL reply drafts
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="Pytest" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" alt="Notion" width="42" height="42" />
+</p>
 
-## 🌱 Interests
-Workflow automation · GitHub Actions Continuous AI · Digital health · Clinical operations
+---
+
+## 📌 Featured Projects
+
+| Project | Focus | Highlights |
+| --- | --- | --- |
+| **[🤖 ai-automation-portfolio](https://github.com/v3tigo/ai-automation-portfolio)** | GitHub Actions AI Suite | 5 live workflows (Healthcare Discharge Gate, Issue/SLA Triage, PR Security Review, Opportunity Digest, Release Notes) + CI |
+| **[🏥 clinic-patient-intake-ai](https://github.com/v3tigo/clinic-patient-intake-ai)** | Healthcare Triage | PHI redaction + emergent red-flag escalation (prototype, clinician review required) |
+| **[📝 clinical-soap-notes-ai](https://github.com/v3tigo/clinical-soap-notes-ai)** | Clinical Documentation | Transcript → structured SOAP note + after-visit summary (clinician sign-off required) |
+| **[🧠 rag-eval-pipeline](https://github.com/v3tigo/rag-eval-pipeline)** | Grounded RAG + CI | BM25 retrieval, strict citations & golden-dataset quality gate |
+| **[🧾 pdf-invoice-processor](https://github.com/v3tigo/pdf-invoice-processor)** | Finance Ops | PDF/text parsing, math reconciliation & anomaly flagging |
+| **[⚙️ ai-automation-starter](https://github.com/v3tigo/ai-automation-starter)** | Webhook Engine | GitHub Actions + n8n/Make/Zapier with Pydantic schemas, HMAC & HITL routing |
