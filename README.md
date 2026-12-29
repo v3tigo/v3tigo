@@ -17,8 +17,7 @@ Final-year medical student (MBBS, Niger Delta University). Clinical and public-h
 
 Full list: **[ai-automation-portfolio](https://github.com/v3tigo/ai-automation-portfolio)**
 
-## Working principles
-- AI assistance is disclosed in every project.
+## Working principles.
 - "Prototype" means it runs on sample data and has not been deployed in a live setting.
 - No HIPAA or other regulatory compliance is claimed.
 - No real patient data or secrets are used or committed.
