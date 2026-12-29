@@ -1,15 +1,12 @@
 # Daniel Kienabere-Kalada
 
-Final-year medical student (MBBS, Niger Delta University, Nigeria). I build prototype automations and am moving toward **healthcare workflow automation**, with a long-term interest in global health equity.
+I build workflow automations that cut manual admin work: intake forms, document processing, CRM and inbox triage, and AI-assisted reporting. I work with Python, n8n, Make, GitHub Actions and REST APIs, and I document every build with tests, limitations and a clear record of what was run.
 
-## What I'm learning
-- Python, GitHub Actions, n8n, Telegram bots and REST APIs
-- Testing and documenting automations so they can be explained line by line
-- Healthcare data handling: de-identification, clinician review and audit trails
+Final-year medical student (MBBS, Niger Delta University). Clinical and public-health background, applied to healthcare operations work.
 
 ## Current focus
-- 🎬 **[YouTube Shorts pipeline](https://github.com/v3tigo/youtube-shorts-pipeline)**: topic → script → images → captioned video, with approval steps. Tested only against stand-in services so far.
-- 🩺 **Healthcare prototypes**: built on test data, not for clinical use
+- 🎬 **[YouTube Shorts pipeline](https://github.com/v3tigo/youtube-shorts-pipeline)**: topic → script → images → captioned video, with approval steps. Tested against stand-in services so far.
+- 🩺 **Healthcare workflow prototypes**: built on test data, reviewed by a clinician-minded workflow, not for clinical use.
 
 ## Projects
 - ⚖️ **[Law firm client intake](https://github.com/v3tigo/ai-automation-portfolio/tree/main/law-firm-intake)**: form → Make → Sheets → email alert. Working prototype.
@@ -20,10 +17,10 @@ Final-year medical student (MBBS, Niger Delta University, Nigeria). I build prot
 
 Full list: **[ai-automation-portfolio](https://github.com/v3tigo/ai-automation-portfolio)**
 
-## Honesty notes
-- I use AI assistance for code and documentation, and I say so in each project.
-- "Prototype" means it runs on sample data and has not been deployed in a clinical or business setting.
-- I do not claim HIPAA or other regulatory compliance for any project.
-- No real patient data is used anywhere, and no secrets are committed.
+## Working principles
+- AI assistance is disclosed in every project.
+- "Prototype" means it runs on sample data and has not been deployed in a live setting.
+- No HIPAA or other regulatory compliance is claimed.
+- No real patient data or secrets are used or committed.
 
-📫 Contact: *(add your email or LinkedIn here)*
+📫 Email: Danielvicky952@gmail.com
