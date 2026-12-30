@@ -40,7 +40,7 @@ Final-year medical student (MBBS, Niger Delta University). Clinical and public-h
 - 🩺 **Healthcare workflow prototypes**: built on test data, not for clinical use.
 
 ## Projects
-- ⚖️ **[Law firm client intake](https://github.com/v3tigo/ai-automation-portfolio/tree/main/law-firm-intake)**: form → Make → Sheets → email alert. Working prototype.
+- ⚖️ **[Law firm client intake](https://github.com/v3tigo/ai-automation-portfolio/blob/main/law-firm-intake/README.md)**: form → Make → Sheets → email alert. Working prototype.
 - 🧾 **[PDF invoice processor](https://github.com/v3tigo/pdf-invoice-processor)**: checks totals, flags duplicates. Working prototype.
 - 🧠 **[RAG assistant + eval harness](https://github.com/v3tigo/rag-eval-pipeline)**: cited answers, CI pass-rate gate.
 - 🏥 **[Clinic intake triage](https://github.com/v3tigo/clinic-patient-intake-ai)**: masks identifiers, flags red-flag symptoms for clinician review. Decision-support prototype, not a medical device.
