@@ -1,57 +1,67 @@
-# Daniel Kienabere-Kalada
+# Daniel Kienabere-Kalada — AI Automation Builder
 
-I build workflow automations that cut manual admin work: intake forms, document processing, CRM and inbox triage, and AI-assisted reporting. I document every build with tests, limitations and a clear record of what was run.
+**I build workflow automations that cut manual admin work** — client intake, enquiry triage,
+appointment booking, document processing and reporting — with **n8n, Make, Zapier and Python**.
+1 year building AI automations, including real client work for **Kindle Associates law firm**.
 
-Final-year medical student (MBBS, Niger Delta University). Clinical and public-health background, applied to healthcare operations work.
+I'm also a final-year MBBS student (Niger Delta University, expected 2027) on a
+**Renaissance (formerly Shell) scholarship**, with a distinction in Paediatrics. That clinical
+background is my differentiator for healthcare-operations work — I understand clinic workflows
+from inside them, and where automation must stop and a human must decide — but most of what I
+build is general business automation for any admin-heavy team.
 
-## Tools I use
+> **Honest status:** apart from the Kindle Associates client work, my builds are documented
+> working prototypes tested on sample/test data, not production systems. No real patient or
+> client data, no HIPAA claim, AI assistance disclosed. Every repo states what was actually
+> run, its tests, and its limitations.
 
-**Automation**
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge)
+## ⭐ Start here
 
-**Languages & testing**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![ruff](https://img.shields.io/badge/ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black)
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| [Law-firm client intake](https://github.com/v3tigo/ai-automation-portfolio/blob/main/law-firm-intake/README.md) | Enquiry form → structured log → instant staff alert, so prospective clients don't wait | Make, Tally, Google Sheets, Gmail | Client work (Kindle Associates) + tested prototype |
+| [WhatsApp appointment booking agent](https://github.com/v3tigo/whatsapp-booking-agent) | Conversation state machine, availability engine, reminders, no-show risk scoring | Python, n8n | Prototype, sample data |
+| [PDF invoice processor](https://github.com/v3tigo/pdf-invoice-processor) | Extracts invoice fields, reconciles subtotal/tax/total, flags duplicates and high-value approvals | Python, pytest, CI | Working prototype |
+| [RAG assistant + eval harness](https://github.com/v3tigo/rag-eval-pipeline) | Source-only answers with citation checks and a CI pass-rate quality gate | Python, GitHub Actions | Tested in CI |
+| [n8n workflow collection](https://github.com/v3tigo/n8n-workflows) | Error alerts, GitHub PR notifications, support-ticket triage, receipt capture | n8n | Importable workflows |
+| [AI automation portfolio](https://github.com/v3tigo/ai-automation-portfolio) | Index of all builds with a status key and limits | Make, n8n, Zapier | Living index |
 
-**AI & media**
-![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers_AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
-![Kokoro TTS](https://img.shields.io/badge/Kokoro_TTS-6E56CF?style=for-the-badge)
+## 🩺 Healthcare-operations builds
 
-**Business apps**
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![Tally](https://img.shields.io/badge/Tally-000000?style=for-the-badge)
+Decision-support prototypes only — clinician review/sign-off always enforced, test data only.
 
-**Code hosting**
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| Project | What it does | Stack |
+|---|---|---|
+| [Clinic patient intake & red-flag triage](https://github.com/v3tigo/clinic-patient-intake-ai) | Masks identifiers before any AI call, deterministic red-flag escalation, structured clinician handoff | Python, pytest |
+| [Clinical SOAP notes](https://github.com/v3tigo/clinical-soap-notes-ai) | Transcript → SOAP note + patient after-visit summary, clinician sign-off enforced | Python, pytest |
+| [Prior-auth & denial appeal builder](https://github.com/v3tigo/prior-auth-appeal-ai) | Completeness checks, missing step-therapy flags, appeal drafts for clinician review | Python, pytest |
+| [Clinic enquiry handler](https://github.com/v3tigo/clinic-enquiry-call-handler) | Validates enquiry/call records, flags red-flag symptoms, builds CRM fields | Python |
 
-## Current focus
-- 🎬 **[YouTube Shorts pipeline](https://github.com/v3tigo/youtube-shorts-pipeline)**: topic → script → images → captioned video, with approval steps. Tested against stand-in services so far.
-- 🩺 **Healthcare workflow prototypes**: built on test data, not for clinical use.
+## 🛠️ Tools
 
-## Projects
-- ⚖️ **[Law firm client intake](https://github.com/v3tigo/ai-automation-portfolio/blob/main/law-firm-intake/README.md)**: form → Make → Sheets → email alert. Working prototype.
-- 🧾 **[PDF invoice processor](https://github.com/v3tigo/pdf-invoice-processor)**: checks totals, flags duplicates. Working prototype.
-- 🧠 **[RAG assistant + eval harness](https://github.com/v3tigo/rag-eval-pipeline)**: cited answers, CI pass-rate gate.
-- 🏥 **[Clinic intake triage](https://github.com/v3tigo/clinic-patient-intake-ai)**: masks identifiers, flags red-flag symptoms for clinician review. Decision-support prototype, not a medical device.
-- 📝 **[SOAP notes](https://github.com/v3tigo/clinical-soap-notes-ai)**: drafts notes that require clinician sign-off. Prototype.
+**Automation:** n8n · Make · Zapier · webhooks/REST APIs · Telegram Bot API
+**Code & testing:** Python · pytest · ruff · GitHub Actions CI · JSON
+**AI:** OpenAI · Gemini · Cloudflare Workers AI — prompt design with human-review gates
+**Business apps:** Google Sheets/Gmail · Slack · Tally
 
-Full list: **[ai-automation-portfolio](https://github.com/v3tigo/ai-automation-portfolio)**
+## 🎓 Background
 
-## Working principles
-- AI assistance is disclosed in every project.
-- "Prototype" means it runs on sample data and has not been deployed in a live setting.
-- No HIPAA or other regulatory compliance is claimed.
-- No real patient data or secrets are used or committed.
+- Final-year MBBS, Niger Delta University (expected 2027) · Distinction in Paediatrics
+- Renaissance (formerly Shell) scholarship
+- Community-medicine outreach lead — 70+ people reached (BP checks, malaria/HIV/syphilis rapid testing)
+- Public-health research: 196-response occupational-health study
+- Secretary-General, NiMSA Standing Committee on Capacity Building · Millennium Fellowship · sickle-cell advocacy
 
-📫 Email: Danielvicky952@gmail.com
+## 🤝 Hire me
+
+Open to entry-level, junior, contract and freelance **workflow-automation, AI-operations and
+healthcare-operations** roles — remote, anywhere. Part-time, contract and freelance work
+alongside final-year medical school. Also available on Upwork ($25/hr) and Fiverr.
+
+📫 **danielvicky952@gmail.com** · Port Harcourt, Nigeria (Africa/Lagos) · [github.com/v3tigo](https://github.com/v3tigo)
+
+## How I build
+
+Problem → design → build → test → document limits. AI assistance is disclosed in every
+project, secrets are never committed, and "prototype" always means exactly that — runs on
+sample data, not deployed live. I'd rather show you honest limits than oversell.
