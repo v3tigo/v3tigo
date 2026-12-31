@@ -4,8 +4,7 @@
 appointment booking, document processing and reporting — with **n8n, Make, Zapier and Python**.
 1 year building AI automations, including real client work for **Kindle Associates law firm**.
 
-I'm also a final-year MBBS student (Niger Delta University, expected 2027) with a
-distinction in Paediatrics. That clinical
+I'm also a final-year MBBS student (Niger Delta University, expected 2027). That clinical
 background is my differentiator for healthcare-operations work — I understand clinic workflows
 from inside them, and where automation must stop and a human must decide — but most of what I
 build is general business automation for any admin-heavy team.
@@ -63,7 +62,7 @@ Decision-support prototypes only — clinician review/sign-off always enforced, 
 
 ## 🎓 Background
 
-- Final-year MBBS, Niger Delta University (expected 2027) · Distinction in Paediatrics
+- Final-year MBBS, Niger Delta University (expected 2027)
 - Passionate about **public health and sickle-cell advocacy** — community-medicine outreach
   lead (70+ people reached: BP checks, malaria/HIV/syphilis rapid testing) and volunteering
 - Health research: 196-response occupational-health study
