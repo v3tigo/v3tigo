@@ -1,3 +1,5 @@
+<p align="left"><img src="https://v3tigo.github.io/dp.png" width="110" alt="Daniel Kienabere-Kalada"></p>
+
 # Daniel Kienabere-Kalada — AI Automation Builder
 
 **I build workflow automations that cut manual admin work** — client intake, enquiry triage,
