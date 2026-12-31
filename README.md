@@ -74,7 +74,7 @@ Open to entry-level, junior, contract and freelance **workflow-automation, AI-op
 healthcare-operations** roles — remote, anywhere. Part-time, contract and freelance work
 alongside final-year medical school. Also available on Upwork ($25/hr) and Fiverr.
 
-📫 **danielvicky952@gmail.com** · Nigeria (Africa/Lagos) · [github.com/v3tigo](https://github.com/v3tigo) · [v3tigo.github.io](https://v3tigo.github.io)
+📫 **danielvicky952@gmail.com** · Nigeria (Africa/Lagos) · [github.com/v3tigo](https://github.com/v3tigo) · [v3tigo.github.io](https://v3tigo.github.io) · [X @v3tigo](https://x.com/v3tigo)
 
 ## How I build
 
