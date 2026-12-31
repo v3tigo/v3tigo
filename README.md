@@ -4,15 +4,15 @@
 appointment booking, document processing and reporting — with **n8n, Make, Zapier and Python**.
 1 year building AI automations, including real client work for **Kindle Associates law firm**.
 
-I'm also a final-year MBBS student (Niger Delta University, expected 2027) on a
-**Renaissance (formerly Shell) scholarship**, with a distinction in Paediatrics. That clinical
+I'm also a final-year MBBS student (Niger Delta University, expected 2027) with a
+distinction in Paediatrics. That clinical
 background is my differentiator for healthcare-operations work — I understand clinic workflows
 from inside them, and where automation must stop and a human must decide — but most of what I
 build is general business automation for any admin-heavy team.
 
 > **Honest status:** apart from the Kindle Associates client work, my builds are documented
 > working prototypes tested on sample/test data, not production systems. No real patient or
-> client data, no HIPAA claim, AI assistance disclosed. Every repo states what was actually
+> client data, no HIPAA claim. Every repo states what was actually
 > run, its tests, and its limitations.
 
 ## ⭐ Start here
@@ -39,18 +39,35 @@ Decision-support prototypes only — clinician review/sign-off always enforced, 
 
 ## 🛠️ Tools
 
-**Automation:** n8n · Make · Zapier · webhooks/REST APIs · Telegram Bot API
+<p>
+  <img src="https://cdn.simpleicons.org/zapier" width="22" alt="Zapier" title="Zapier">&nbsp;
+  <img src="https://cdn.simpleicons.org/make" width="22" alt="Make" title="Make">&nbsp;
+  <img src="https://cdn.simpleicons.org/n8n" width="22" alt="n8n" title="n8n">&nbsp;
+  <img src="https://cdn.simpleicons.org/python" width="22" alt="Python" title="Python">&nbsp;
+  <img src="https://cdn.simpleicons.org/github" width="22" alt="GitHub" title="GitHub">&nbsp;
+  <img src="https://cdn.simpleicons.org/githubactions" width="22" alt="GitHub Actions" title="GitHub Actions">&nbsp;
+  <img src="https://cdn.simpleicons.org/telegram" width="22" alt="Telegram" title="Telegram">&nbsp;
+  <img src="https://cdn.simpleicons.org/slack" width="22" alt="Slack" title="Slack">&nbsp;
+  <img src="https://cdn.simpleicons.org/googlesheets" width="22" alt="Google Sheets" title="Google Sheets">&nbsp;
+  <img src="https://cdn.simpleicons.org/gmail" width="22" alt="Gmail" title="Gmail">&nbsp;
+  <img src="https://cdn.simpleicons.org/whatsapp" width="22" alt="WhatsApp" title="WhatsApp">&nbsp;
+  <img src="https://cdn.simpleicons.org/shopify" width="22" alt="Shopify" title="Shopify">&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini" width="22" alt="Gemini" title="Gemini">&nbsp;
+  <img src="https://cdn.simpleicons.org/cloudflare" width="22" alt="Cloudflare" title="Cloudflare">
+</p>
+
+**Automation (4+ platforms):** Zapier · Make · n8n · Python · webhooks/REST APIs · Telegram Bot API
 **Code & testing:** Python · pytest · ruff · GitHub Actions CI · JSON
 **AI:** OpenAI · Gemini · Cloudflare Workers AI — prompt design with human-review gates
-**Business apps:** Google Sheets/Gmail · Slack · Tally
+**Business apps:** Google Sheets/Gmail · Slack · WhatsApp · Shopify · Tally
 
 ## 🎓 Background
 
 - Final-year MBBS, Niger Delta University (expected 2027) · Distinction in Paediatrics
-- Renaissance (formerly Shell) scholarship
-- Community-medicine outreach lead — 70+ people reached (BP checks, malaria/HIV/syphilis rapid testing)
-- Public-health research: 196-response occupational-health study
-- Secretary-General, NiMSA Standing Committee on Capacity Building · Millennium Fellowship · sickle-cell advocacy
+- Passionate about **public health and sickle-cell advocacy** — community-medicine outreach
+  lead (70+ people reached: BP checks, malaria/HIV/syphilis rapid testing) and volunteering
+- Health research: 196-response occupational-health study
+- Secretary-General, NiMSA Standing Committee on Capacity Building · Millennium Fellowship
 
 ## 🤝 Hire me
 
@@ -58,10 +75,9 @@ Open to entry-level, junior, contract and freelance **workflow-automation, AI-op
 healthcare-operations** roles — remote, anywhere. Part-time, contract and freelance work
 alongside final-year medical school. Also available on Upwork ($25/hr) and Fiverr.
 
-📫 **danielvicky952@gmail.com** · Nigeria (Africa/Lagos) · [github.com/v3tigo](https://github.com/v3tigo)
+📫 **danielvicky952@gmail.com** · Nigeria (Africa/Lagos) · [github.com/v3tigo](https://github.com/v3tigo) · [v3tigo.github.io](https://v3tigo.github.io)
 
 ## How I build
 
-Problem → design → build → test → document limits. AI assistance is disclosed in every
-project, secrets are never committed, and "prototype" always means exactly that — runs on
-sample data, not deployed live. I'd rather show you honest limits than oversell.
+Problem → design → build → test → document limits. I'd rather show you honest limits
+than oversell.
